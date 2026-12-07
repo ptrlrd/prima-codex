@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prima Codex · Meticulously crafted tools, built to win</title>
+  <meta name="description" content="Prima Codex builds meticulously crafted gaming tools, built to win. Meet Spire Codex, the complete database, wiki, and Overwolf companion for Slay the Spire 2." />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Prima Codex, meticulously crafted tools, built to win" />
+  <meta property="og:description" content="Meet Spire Codex, the complete database, wiki, and companion for Slay the Spire 2." />
+  <meta property="og:site_name" content="Prima Codex" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ====================== NAV ====================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#" aria-label="Prima Codex home">
+        <span class="brand__name">Prima&nbsp;Codex</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#product">Products</a>
+        <a href="#features">Spire Codex</a>
+        <a href="#about">About</a>
+        <a class="btn btn--primary btn--sm" href="#get">Get it</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#product">Products</a>
+      <a href="#features">Spire Codex</a>
+      <a href="#about">About</a>
+      <a class="btn btn--primary" href="#get">Get it</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ====================== HERO ====================== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <span class="eyebrow">Prima Codex, independent software studio</span>
+          <h1 class="hero__title">Meticulously crafted tools, built to&nbsp;win.</h1>
+          <p class="hero__lede">
+            We build focused, lovingly made companion software for the games we obsess over.
+            Our first release is <strong>Spire Codex</strong>: the complete database, wiki, and
+            in-game companion for <em>Slay the&nbsp;Spire&nbsp;2</em>.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="https://www.overwolf.com/app/ptrlrd-spire_codex" target="_blank" rel="noopener">Get it on Overwolf</a>
+            <a class="btn btn--ghost btn--lg" href="https://spire-codex.com/" target="_blank" rel="noopener">Explore the database →</a>
+          </div>
+          <p class="hero__meta">Free · Overwolf desktop app and web database · 14 languages, updated within hours of every patch</p>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="shot shot--hero">
+            <img src="assets/screenshots/live-run-tracker.jpg" width="1200" height="675"
+                 alt="Spire Codex live run overlay beside Slay the Spire 2, mirroring the current deck, relics, potions, HP, gold, and act" loading="eager" />
+          </div>
+          <div class="hero__glow" aria-hidden="true"></div>
+          <ul class="hero__counts" aria-label="Database size">
+            <li><span class="hero__count" data-stat="cards">576</span> cards</li>
+            <li><span class="hero__count" data-stat="relics">293</span> relics</li>
+            <li><span class="hero__count" data-stat="languages">14</span> languages</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== STRIP ====================== -->
+    <section class="strip">
+      <div class="container strip__inner">
+        <p class="strip__label">Built for the community that loves the climb</p>
+        <ul class="strip__items">
+          <li>Instant in-game lookups, no alt-tab</li>
+          <li>Live run tracker and leaderboards</li>
+          <li>14 languages, updated every patch</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====================== PRODUCT SHOWCASE ====================== -->
+    <section class="product" id="product">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow--accent">Featured product</span>
+          <h2 class="section-title">Spire Codex</h2>
+          <p class="section-sub">
+            The complete database, wiki, and companion for <em>Slay the Spire 2</em>. Browse every
+            card, relic, character, monster, potion, event, and power. Run the Overwolf overlay
+            while you play and look up anything mid-fight without leaving the game. On a second
+            monitor it opens a full dashboard the moment the game launches.
+          </p>
+        </div>
+
+        <div class="shotgrid reveal">
+          <figure class="shot shot--wide">
+            <img src="assets/screenshots/codex-browser.jpg" width="1200" height="675" loading="lazy"
+                 alt="The Spire Codex card browser, showing a searchable list of cards with full details for the selected card" />
+            <figcaption>Complete database, every card, relic, and enemy a click away.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screenshots/quick-peek.jpg" width="1200" height="675" loading="lazy"
+                 alt="The Quick Peek overlay looking up a power mid-run with Ctrl+Space, over the game" />
+            <figcaption>Quick Peek, hit a hotkey to look anything up without leaving the game.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screenshots/leaderboards.jpg" width="1200" height="675" loading="lazy"
+                 alt="Community leaderboards ranking players by fastest wins and highest ascension" />
+            <figcaption>Community leaderboards, see how your climbs stack up.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== FEATURES ====================== -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Everything from the run, nothing in your way</h2>
+          <p class="section-sub">Spire Codex sits quietly alongside the game and hands you the right information the moment you need it.</p>
+        </div>
+
+        <div class="grid grid--features">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M14 3v5h5"/><path d="M8 13h7"/><path d="M8 17h5"/></svg>
+            </div>
+            <h3 class="card__title">Complete database and wiki</h3>
+            <p class="card__text">Every card, relic, character, monster, potion, event, and power, all searchable and filterable by character, rarity, and keyword.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            </div>
+            <h3 class="card__title">Instant in-game lookups</h3>
+            <p class="card__text">Press a hotkey mid-run to look up any card, relic, monster intent, or event branch in seconds, without alt-tabbing out of the game.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v6"/><path d="M21 7h-6"/></svg>
+            </div>
+            <h3 class="card__title">Live run tracker</h3>
+            <p class="card__text">The overlay mirrors your deck, relics, potions, HP, gold, and act as you play, read straight from the game with nothing to enter by hand.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="11" width="3" height="7" rx="1"/><rect x="13" y="7" width="3" height="11" rx="1"/></svg>
+            </div>
+            <h3 class="card__title">Leaderboards and meta</h3>
+            <p class="card__text">Finished runs upload automatically. Compare your climbs against the community, track daily seeds, and see where the meta is heading.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg>
+            </div>
+            <h3 class="card__title">14 languages, always current</h3>
+            <p class="card__text">The full database ships in every language the game does, and new builds are pulled in within hours of release, so nothing is ever stale.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17l-5-5 5-5"/><path d="M16 7l5 5-5 5"/><path d="M13 4l-2 16"/></svg>
+            </div>
+            <h3 class="card__title">Open, self-hostable API</h3>
+            <p class="card__text">All of the data sits behind a documented API you can build on. Make a bot, a tool, or your own dashboard, or host the whole thing yourself.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ABOUT ====================== -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="about__copy reveal">
+          <span class="eyebrow eyebrow--accent">About Prima Codex</span>
+          <h2 class="section-title">A small studio with a high bar.</h2>
+          <p>
+            Prima Codex is an independent software studio. We make a deliberately small number of
+            tools and try to make each one feel inevitable: fast, quiet, and respectful of your
+            time and your data.
+          </p>
+          <p>
+            We started where every good tool starts, with a problem we had ourselves. We wanted a
+            single, reliable place to understand <em>Slay the Spire 2</em>, from the smallest card
+            interaction to the shape of the whole meta. Spire Codex is the result, and it is only
+            the beginning of what we are building.
+          </p>
+          <div class="about__values">
+            <div class="value"><span class="value__k">Crafted</span><span class="value__v">Details obsessed over, not bolted on.</span></div>
+            <div class="value"><span class="value__k">Current</span><span class="value__v">Updated within hours of every patch.</span></div>
+            <div class="value"><span class="value__k">Focused</span><span class="value__v">Few products, each done properly.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== GET IT CTA ====================== -->
+    <section class="cta" id="get">
+      <div class="container cta__inner reveal">
+        <h2 class="cta__title">Climb smarter. Get Spire Codex.</h2>
+        <p class="cta__sub">Free, and ready in about a minute. Install the Overwolf app to play with the overlay, or browse the full database right in your browser.</p>
+        <div class="cta__buttons">
+          <a class="btn btn--primary btn--lg" href="https://www.overwolf.com/app/ptrlrd-spire_codex" target="_blank" rel="noopener">Get it on Overwolf</a>
+          <a class="btn btn--dark btn--lg" href="https://spire-codex.com/" target="_blank" rel="noopener">Explore the database</a>
+        </div>
+        <p class="cta__note">Spire Codex is an unofficial fan project and is not affiliated with Mega Crit or <em>Slay the Spire 2</em>.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#" aria-label="Prima Codex home">
+          <span class="brand__name">Prima&nbsp;Codex</span>
+        </a>
+        <p class="footer__tag">Meticulously crafted tools, built to win.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Spire Codex">
+        <h4>Spire Codex</h4>
+        <a href="https://spire-codex.com/" target="_blank" rel="noopener">Database</a>
+        <a href="https://www.overwolf.com/app/ptrlrd-spire_codex" target="_blank" rel="noopener">Overwolf app</a>
+        <a href="#features">Features</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Company">
+        <h4>Company</h4>
+        <a href="#about">About</a>
+        <a href="mailto:im@ptrlrd.com">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer__base">
+      <span>© <span id="year">2026</span> Prima Codex. All rights reserved.</span>
+      <span class="footer__fine">Not affiliated with Mega Crit or <em>Slay the Spire 2</em>.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
