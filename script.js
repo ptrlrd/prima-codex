@@ -67,19 +67,28 @@
       });
     }
 
-    fetch(API + "/stats")
+    fetch(API + "/stats?channel=beta")
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
         if (!d) return;
         setStat("cards", d.cards);
         setStat("relics", d.relics);
+        setStat("monsters", d.monsters);
       })
       .catch(function () { /* keep fallback */ });
 
-    fetch(API + "/languages")
+    fetch(API + "/languages?channel=beta")
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
         if (Array.isArray(d)) setStat("languages", d.length);
+      })
+      .catch(function () { /* keep fallback */ });
+
+    /* Miracle Parade language count from its public API. */
+    fetch("https://api.miracleparade.com/v1")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && Array.isArray(d.locales)) setStat("parade-languages", d.locales.length);
       })
       .catch(function () { /* keep fallback */ });
   }
