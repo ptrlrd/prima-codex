@@ -92,4 +92,49 @@
       })
       .catch(function () { /* keep fallback */ });
   }
+
+  /* Icon tray tooltips. Hover and focus are handled in CSS;
+     this adds tap to toggle, Escape and click outside to close. */
+  var tools = document.querySelectorAll(".tool");
+  function closeTools(except) {
+    tools.forEach(function (t) { if (t !== except) t.classList.remove("is-open"); });
+  }
+  tools.forEach(function (tool) {
+    tool.addEventListener("click", function (e) {
+      e.stopPropagation();
+      closeTools(tool);
+      tool.classList.toggle("is-open");
+    });
+  });
+  document.addEventListener("click", function () { closeTools(null); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeTools(null);
+  });
+
+  /* Players / Devs tabs */
+  document.querySelectorAll("[data-tabs]").forEach(function (group) {
+    var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () { select(tab, false); });
+      tab.addEventListener("keydown", function (e) {
+        var next = null;
+        if (e.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+        else if (e.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+        else if (e.key === "Home") next = tabs[0];
+        else if (e.key === "End") next = tabs[tabs.length - 1];
+        if (next) { e.preventDefault(); select(next, true); }
+      });
+    });
+    if (tabs.length) select(tabs[0], false);
+  });
 })();

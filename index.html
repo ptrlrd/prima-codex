@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prima Codex · Companion tools for game communities</title>
-  <meta name="description" content="Prima Codex is an independent studio making open source databases, overlays, mods, Discord bots and APIs for game communities. Home of Spire Codex for Slay the Spire 2 and Miracle Parade for Petit Planet." />
+  <title>Prima Codex · Live databases, overlays and open APIs for games</title>
+  <meta name="description" content="Prima Codex builds free, open source databases, overlays, mods, Discord bots and APIs for game communities. Home of Spire Codex for Slay the Spire 2 and Miracle Parade for Petit Planet." />
   <meta name="theme-color" content="#faf8f4" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Prima Codex, companion tools for game communities" />
-  <meta property="og:description" content="Home of Spire Codex for Slay the Spire 2 and Miracle Parade for Petit Planet." />
+  <meta property="og:title" content="Prima Codex" />
+  <meta property="og:description" content="Live databases, overlays and open APIs for games worth obsessing over. Home of Spire Codex and Miracle Parade." />
   <meta property="og:site_name" content="Prima Codex" />
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -21,6 +21,18 @@
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+  <!-- Icon sprite -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></symbol>
+    <symbol id="i-overlay" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/><rect x="12.5" y="7" width="5.5" height="6" rx="1"/></symbol>
+    <symbol id="i-mod" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="5"/><path d="M7 10v4"/><path d="M5 12h4"/><path d="M15.5 11h.01"/><path d="M18 13h.01"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01"/><path d="M12 10.5h.01"/><path d="M15 10.5h.01"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></symbol>
+    <symbol id="i-api" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 5l-3 14"/></symbol>
+    <symbol id="i-wiki" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v14H6a2 2 0 0 0 0 4h13"/><path d="M9 7.5h6"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5"/><path d="M12 12v9"/><path d="M12 12L4 7.5"/></symbol>
+  </svg>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ====================== NAV ====================== -->
@@ -49,106 +61,128 @@
   </header>
 
   <main id="main">
-    <!-- ====================== HERO + WORK INDEX ====================== -->
+    <!-- ====================== HERO ====================== -->
     <section class="hero">
       <div class="container">
-        <p class="kicker">Prima Codex, independent software studio</p>
-        <h1 class="hero__title">Companion tools for the games people can't put&nbsp;down.</h1>
-        <p class="hero__lede">
-          Databases, overlays, mods, Discord bots and open APIs for game communities.
-          Two projects so far, both free to use and both open source.
-        </p>
+        <h1 class="hero__title">Prima Codex</h1>
+        <p class="hero__sub">Live databases, overlays and open APIs for games worth obsessing over.</p>
+        <p class="hero__lede">Free, open source tools built directly from game data, for players mid run and devs building what comes next.</p>
 
-        <ol class="index" id="work" aria-label="Projects">
-          <li>
-            <a class="index__row index__row--spire" href="#spire-codex">
-              <span class="index__num">01</span>
-              <span class="index__name">Spire Codex</span>
-              <span class="index__game">Slay the Spire 2</span>
-              <span class="index__kind">Database, overlay, Steam mods, Discord bot, API</span>
-              <span class="index__arrow" aria-hidden="true">↓</span>
-            </a>
-          </li>
-          <li>
-            <a class="index__row index__row--parade" href="#miracle-parade">
-              <span class="index__num">02</span>
-              <span class="index__name">Miracle Parade <span class="tag">New</span></span>
-              <span class="index__game">Petit Planet</span>
-              <span class="index__kind">Wiki, planning tools, Discord bot, API</span>
-              <span class="index__arrow" aria-hidden="true">↓</span>
-            </a>
-          </li>
-        </ol>
+        <div class="jump" id="work">
+          <a class="jump__card theme-spire" href="#spire-codex">
+            <span class="jump__name">Spire Codex</span>
+            <span class="jump__game">Slay the Spire 2</span>
+            <span class="jump__icons">
+              <svg class="icon" role="img" aria-label="Web database"><use href="#i-web"/></svg>
+              <svg class="icon" role="img" aria-label="Overwolf overlay"><use href="#i-overlay"/></svg>
+              <svg class="icon" role="img" aria-label="Steam mod"><use href="#i-mod"/></svg>
+              <svg class="icon" role="img" aria-label="Discord bot"><use href="#i-bot"/></svg>
+              <svg class="icon" role="img" aria-label="Asset exporter"><use href="#i-export"/></svg>
+              <svg class="icon" role="img" aria-label="API"><use href="#i-api"/></svg>
+            </span>
+            <span class="jump__arrow" aria-hidden="true">↓</span>
+          </a>
+          <a class="jump__card theme-parade" href="#miracle-parade">
+            <span class="jump__name">Miracle Parade <span class="tag">New</span></span>
+            <span class="jump__game">Petit Planet</span>
+            <span class="jump__icons">
+              <svg class="icon" role="img" aria-label="Wiki"><use href="#i-wiki"/></svg>
+              <svg class="icon" role="img" aria-label="3D tools"><use href="#i-cube"/></svg>
+              <svg class="icon" role="img" aria-label="Discord bot"><use href="#i-bot"/></svg>
+              <svg class="icon" role="img" aria-label="API"><use href="#i-api"/></svg>
+            </span>
+            <span class="jump__arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
       </div>
     </section>
 
     <!-- ====================== SPIRE CODEX ====================== -->
-    <section class="project project--spire" id="spire-codex">
+    <section class="project theme-spire" id="spire-codex">
       <div class="container">
         <div class="project__head reveal">
-          <div>
-            <p class="kicker">01 · Slay the Spire 2</p>
-            <h2 class="project__title">Spire Codex</h2>
-            <p class="project__lede">
-              The complete database and companion for <em>Slay the Spire 2</em>. It started as a
-              wiki and grew into six services: a website, an in-game overlay, two Steam mods,
-              a Discord bot and an open API.
-            </p>
-            <div class="actions">
-              <a class="btn btn--accent" href="https://spire-codex.com/" target="_blank" rel="noopener">Open spire-codex.com</a>
-              <a class="btn btn--line" href="https://www.overwolf.com/app/ptrlrd-spire_codex" target="_blank" rel="noopener">Get the overlay</a>
-              <a class="btn btn--line" href="https://github.com/ptrlrd/spire-codex" target="_blank" rel="noopener">Source on GitHub</a>
-            </div>
+          <h2 class="project__title">Spire Codex <span class="project__game">Slay the Spire 2</span></h2>
+          <p class="project__lede">Everything in the game, parsed straight from the source files within hours of every patch.</p>
+          <div class="actions">
+            <a class="btn btn--accent" href="https://spire-codex.com/" target="_blank" rel="noopener">Open spire-codex.com</a>
+            <a class="btn btn--line" href="https://www.overwolf.com/app/ptrlrd-spire_codex" target="_blank" rel="noopener">Get Overwolf Overlay</a>
+            <a class="btn btn--line" href="https://github.com/ptrlrd/spire-codex" target="_blank" rel="noopener">GitHub</a>
           </div>
-
-          <dl class="facts" aria-label="Spire Codex in numbers">
-            <div><dt>Cards</dt><dd data-stat="cards">717</dd></div>
-            <div><dt>Relics</dt><dd data-stat="relics">315</dd></div>
-            <div><dt>Monsters</dt><dd data-stat="monsters">117</dd></div>
-            <div><dt>Languages</dt><dd data-stat="languages">17</dd></div>
-          </dl>
         </div>
 
-        <figure class="shot shot--lead reveal">
-          <img src="assets/screenshots/live-run-tracker.jpg" width="1200" height="675" loading="lazy"
-               alt="Spire Codex live run overlay beside Slay the Spire 2, mirroring the current deck, relics, potions, HP, gold and act" />
-        </figure>
+        <dl class="facts reveal" aria-label="Spire Codex in numbers">
+          <div><dd data-stat="cards">717</dd><dt>Cards</dt></div>
+          <div><dd data-stat="relics">315</dd><dt>Relics</dt></div>
+          <div><dd data-stat="monsters">117</dd><dt>Monsters</dt></div>
+          <div><dd data-stat="languages">17</dd><dt>Languages</dt></div>
+        </dl>
 
-        <h3 class="project__sub reveal">Six services so far</h3>
-        <ol class="services reveal">
-          <li class="service">
-            <h4 class="service__name">Web database</h4>
-            <p class="service__text">Every card, relic, monster, potion, event and power, searchable and filterable. Run uploads, community leaderboards and meta stats sit on top.</p>
-            <a class="service__link" href="https://spire-codex.com/" target="_blank" rel="noopener">spire-codex.com</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Overwolf overlay</h4>
-            <p class="service__text">A live run tracker that mirrors your deck, relics, potions, HP and gold as you play, plus a hotkey lookup so you never alt-tab mid-fight.</p>
-            <a class="service__link" href="https://www.overwolf.com/app/ptrlrd-spire_codex" target="_blank" rel="noopener">Overwolf app store</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Steam mod</h4>
-            <p class="service__text">Runs inside the game itself. It uploads your runs as you play, shows what the community picks, adds a post-run summary and includes a route planner for the map.</p>
-            <a class="service__link" href="https://spire-codex.com/mod" target="_blank" rel="noopener">spire-codex.com/mod</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Exporter</h4>
-            <p class="service__text">The tool that generates every image on Spire Codex, released as a mod so anyone can use it. It renders cards, characters and monsters straight out of the running game as full-quality PNGs.</p>
-            <a class="service__link" href="https://spire-codex.com/exporter" target="_blank" rel="noopener">spire-codex.com/exporter</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Knowledge Demon</h4>
-            <p class="service__text">A Discord bot with rich lookups for anything in the game, community run stats and tier lists, and a full set of moderation tools with a web dashboard.</p>
-            <a class="service__link" href="https://bot.spire-codex.com/" target="_blank" rel="noopener">bot.spire-codex.com</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Open API</h4>
-            <p class="service__text">All of the data sits behind a documented API anyone can build on. Make a bot, a tool or a dashboard, or host the whole thing yourself.</p>
-            <a class="service__link" href="https://spire-codex.com/developers" target="_blank" rel="noopener">Developer docs</a>
-          </li>
-        </ol>
+        <ul class="tray reveal" aria-label="What Spire Codex includes">
+          <li><button class="tool" type="button" aria-describedby="tip-sc-web"><svg class="icon" aria-hidden="true"><use href="#i-web"/></svg>Web Database<span class="tool__tip" role="tooltip" id="tip-sc-web">Searchable database of every card, relic and monster, plus community run leaderboards.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-sc-overlay"><svg class="icon" aria-hidden="true"><use href="#i-overlay"/></svg>Overwolf Overlay<span class="tool__tip" role="tooltip" id="tip-sc-overlay">Live HUD over the game that tracks your deck, gold and HP, with a hotkey lookup so you never leave the fight.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-sc-mod"><svg class="icon" aria-hidden="true"><use href="#i-mod"/></svg>Steam Mod<span class="tool__tip" role="tooltip" id="tip-sc-mod">Uploads your runs as you play, shows community pick rates inside the game and adds a route planner.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-sc-bot"><svg class="icon" aria-hidden="true"><use href="#i-bot"/></svg>Knowledge Demon<span class="tool__tip" role="tooltip" id="tip-sc-bot">Discord bot for instant card lookups, meta tier lists and server moderation.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-sc-export"><svg class="icon" aria-hidden="true"><use href="#i-export"/></svg>Asset Exporter<span class="tool__tip" role="tooltip" id="tip-sc-export">Mod that renders full resolution PNGs of cards and monsters straight from the game engine.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-sc-api"><svg class="icon" aria-hidden="true"><use href="#i-api"/></svg>Open REST API<span class="tool__tip" role="tooltip" id="tip-sc-api">Free, documented JSON endpoints powering the whole ecosystem.</span></button></li>
+        </ul>
+
+        <div class="tabs reveal" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Spire Codex audience">
+            <button class="tabs__tab" type="button" role="tab" id="tab-sc-players" aria-controls="panel-sc-players" aria-selected="true">For Players</button>
+            <button class="tabs__tab" type="button" role="tab" id="tab-sc-devs" aria-controls="panel-sc-devs" aria-selected="false" tabindex="-1">For Devs</button>
+          </div>
+
+          <div class="tabs__panel" role="tabpanel" id="panel-sc-players" aria-labelledby="tab-sc-players">
+            <ul class="services">
+              <li class="service">
+                <h3 class="service__name">Web Database</h3>
+                <p class="service__text">Search and filter every card, relic, monster, potion, event and power. Upload runs to climb community leaderboards and check live meta stats.</p>
+                <a class="service__link" href="https://spire-codex.com/" target="_blank" rel="noopener">spire-codex.com</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">Overwolf Overlay</h3>
+                <p class="service__text">Mirrors your live deck, relics, potions, HP and gold while you play. Hit a hotkey to look up any mechanic mid fight without leaving the game.</p>
+                <a class="service__link" href="https://www.overwolf.com/app/ptrlrd-spire_codex" target="_blank" rel="noopener">Overwolf App Store</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">Steam Mod</h3>
+                <p class="service__text">Runs inside Slay the Spire 2. Logs your runs automatically, shows how often the community takes each relic an ancient offers, and adds a map route planner.</p>
+                <a class="service__link" href="https://spire-codex.com/mod" target="_blank" rel="noopener">spire-codex.com/mod</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">Knowledge Demon</h3>
+                <p class="service__text">Pull up cards, relics and community run stats directly inside your Discord server with slash commands.</p>
+                <a class="service__link" href="https://bot.spire-codex.com/" target="_blank" rel="noopener">bot.spire-codex.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tabs__panel" role="tabpanel" id="panel-sc-devs" aria-labelledby="tab-sc-devs">
+            <ul class="services">
+              <li class="service">
+                <h3 class="service__name">Open REST API</h3>
+                <p class="service__text">Every card, relic, monster and run stat sits behind a fast, documented API. Build your own bot, overlay or dashboard, or host the entire stack yourself.</p>
+                <a class="service__link" href="https://spire-codex.com/developers" target="_blank" rel="noopener">Developer Docs</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">Asset Exporter</h3>
+                <p class="service__text">The exact rendering tool used to build Spire Codex, released as open source. Extracts cards, characters and monsters straight from the running game as crisp PNGs.</p>
+                <a class="service__link" href="https://spire-codex.com/exporter" target="_blank" rel="noopener">spire-codex.com/exporter</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">17 Languages</h3>
+                <p class="service__text">Shipped in every language Slay the Spire 2 supports, ready out of the box through the API.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
 
         <div class="shots reveal">
+          <figure class="shot shot--wide">
+            <img src="assets/screenshots/live-run-tracker.jpg" width="1200" height="675" loading="lazy"
+                 alt="Spire Codex live run overlay beside Slay the Spire 2, mirroring the current deck, relics, potions, HP, gold and act" />
+            <figcaption>The live run tracker, mirroring your run as you play.</figcaption>
+          </figure>
           <figure class="shot">
             <img src="assets/screenshots/codex-browser.jpg" width="1200" height="675" loading="lazy"
                  alt="The Spire Codex card browser, showing a searchable list of cards with full details for the selected card" />
@@ -156,7 +190,7 @@
           </figure>
           <figure class="shot">
             <img src="assets/screenshots/quick-peek.jpg" width="1200" height="675" loading="lazy"
-                 alt="The Quick Peek overlay looking up a power mid-run with Ctrl+Space, over the game" />
+                 alt="The Quick Peek overlay looking up a power mid run with Ctrl+Space, over the game" />
             <figcaption>Quick Peek, a hotkey lookup over the game.</figcaption>
           </figure>
           <figure class="shot">
@@ -166,66 +200,86 @@
           </figure>
         </div>
 
-        <p class="project__note">Spire Codex is an unofficial fan project and is not affiliated with Mega Crit or <em>Slay the Spire 2</em>.</p>
+        <p class="project__note">Unofficial fan project. Not affiliated with Mega Crit or <em>Slay the Spire 2</em>.</p>
       </div>
     </section>
 
     <!-- ====================== MIRACLE PARADE ====================== -->
-    <section class="project project--parade" id="miracle-parade">
+    <section class="project theme-parade" id="miracle-parade">
       <div class="container">
         <div class="project__split reveal">
-          <figure class="shot shot--lead">
+          <figure class="shot">
             <img src="assets/screenshots/miracle-parade.jpg" width="1200" height="630" loading="lazy"
                  alt="Miracle Parade, wiki and community database for Petit Planet, shown over art of small green planetoids floating in a starry sea" />
           </figure>
 
-          <div>
-            <p class="kicker">02 · Petit Planet <span class="tag">New</span></p>
-            <h2 class="project__title">Miracle Parade</h2>
-            <p class="project__lede">
-              The community wiki and database for <em>Petit Planet</em>. Neighbors, creatures,
-              furniture, clothing, recipes and every planetoid in the Starsea, with tools for
-              planning your day and your house. Anyone can sign in and help fill it in.
-            </p>
+          <div class="project__head">
+            <h2 class="project__title">Miracle Parade <span class="project__game">Petit Planet <span class="tag">New</span></span></h2>
+            <p class="project__lede">A community edited wiki, 3D planning tools and a live planet tracker for the Starsea.</p>
             <div class="actions">
               <a class="btn btn--accent" href="https://miracleparade.com/" target="_blank" rel="noopener">Open miracleparade.com</a>
-              <a class="btn btn--line" href="https://github.com/ptrlrd/miracle-parade" target="_blank" rel="noopener">Source on GitHub</a>
+              <a class="btn btn--line" href="https://github.com/ptrlrd/miracle-parade" target="_blank" rel="noopener">GitHub</a>
             </div>
           </div>
         </div>
 
-        <dl class="facts facts--row reveal" aria-label="Miracle Parade in numbers">
-          <div><dt>Articles</dt><dd>2,700+</dd></div>
-          <div><dt>Furniture</dt><dd>900+</dd></div>
-          <div><dt>Clothing</dt><dd>680+</dd></div>
-          <div><dt>Languages</dt><dd data-stat="parade-languages">15</dd></div>
+        <dl class="facts reveal" aria-label="Miracle Parade in numbers">
+          <div><dd>2,700+</dd><dt>Articles</dt></div>
+          <div><dd>900+</dd><dt>Furniture</dt></div>
+          <div><dd>680+</dd><dt>Clothing</dt></div>
+          <div><dd data-stat="parade-languages">15</dd><dt>Languages</dt></div>
         </dl>
 
-        <h3 class="project__sub reveal">What's in it</h3>
-        <ol class="services reveal">
-          <li class="service">
-            <h4 class="service__name">Wiki and database</h4>
-            <p class="service__text">Thousands of linked pages covering the whole game. Editing is open, so players fix mistakes and fill in missing facts as they find them.</p>
-            <a class="service__link" href="https://miracleparade.com/" target="_blank" rel="noopener">miracleparade.com</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Planning tools</h4>
-            <p class="service__text">An outfit studio with 3D try-on, a house planner, gift and recipe finders, a daily tracker and a view of what's out on your planet right now.</p>
-            <a class="service__link" href="https://miracleparade.com/tools" target="_blank" rel="noopener">Browse the tools</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Mobai</h4>
-            <p class="service__text">The wiki's Discord bot. Slash command lookups, what you can catch this hour, and official game news posted straight to a channel.</p>
-            <a class="service__link" href="https://miracleparade.com/tools/discord-bot" target="_blank" rel="noopener">Add the bot</a>
-          </li>
-          <li class="service">
-            <h4 class="service__name">Free public API</h4>
-            <p class="service__text">Everything on the site as read-only JSON. No key and no sign-in, callable from any website, with a full export in one request.</p>
-            <a class="service__link" href="https://miracleparade.com/developers" target="_blank" rel="noopener">Developer docs</a>
-          </li>
-        </ol>
+        <ul class="tray reveal" aria-label="What Miracle Parade includes">
+          <li><button class="tool" type="button" aria-describedby="tip-mp-wiki"><svg class="icon" aria-hidden="true"><use href="#i-wiki"/></svg>Community Wiki<span class="tool__tip" role="tooltip" id="tip-mp-wiki">2,700+ linked pages anyone can sign in and edit as new discoveries drop.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-mp-studio"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg>3D Outfit and House Studio<span class="tool__tip" role="tooltip" id="tip-mp-studio">Try on outfits in 3D, lay out your house and check what's out on your planet right now.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-mp-bot"><svg class="icon" aria-hidden="true"><use href="#i-bot"/></svg>Mobai Discord Bot<span class="tool__tip" role="tooltip" id="tip-mp-bot">Slash command lookups, what you can catch this hour, and official news posted to your server.</span></button></li>
+          <li><button class="tool" type="button" aria-describedby="tip-mp-api"><svg class="icon" aria-hidden="true"><use href="#i-api"/></svg>Zero Auth JSON API<span class="tool__tip" role="tooltip" id="tip-mp-api">Public read only API with the full dataset in a single request. Zero authentication.</span></button></li>
+        </ul>
 
-        <p class="project__note">Miracle Parade is an unofficial fan site and is not affiliated with HoYoverse or miHoYo.</p>
+        <div class="tabs reveal" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Miracle Parade audience">
+            <button class="tabs__tab" type="button" role="tab" id="tab-mp-players" aria-controls="panel-mp-players" aria-selected="true">For Players</button>
+            <button class="tabs__tab" type="button" role="tab" id="tab-mp-devs" aria-controls="panel-mp-devs" aria-selected="false" tabindex="-1">For Devs</button>
+          </div>
+
+          <div class="tabs__panel" role="tabpanel" id="panel-mp-players" aria-labelledby="tab-mp-players">
+            <ul class="services">
+              <li class="service">
+                <h3 class="service__name">Wiki and Database</h3>
+                <p class="service__text">Thousands of linked pages covering neighbors, creatures, furniture, clothing, recipes and every planetoid in the Starsea. Open editing lets players fix details and fill gaps fast.</p>
+                <a class="service__link" href="https://miracleparade.com/" target="_blank" rel="noopener">miracleparade.com</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">Planning Tools</h3>
+                <p class="service__text">Test combinations in a 3D outfit studio, plan room layouts, search gifts and recipes, check off daily tasks and see what's currently out on your planet.</p>
+                <a class="service__link" href="https://miracleparade.com/tools" target="_blank" rel="noopener">Browse Tools</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">Mobai</h3>
+                <p class="service__text">Check what you can catch this hour, look up items with slash commands and send official Petit Planet news straight to a channel.</p>
+                <a class="service__link" href="https://miracleparade.com/tools/discord-bot" target="_blank" rel="noopener">Add to Discord</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tabs__panel" role="tabpanel" id="panel-mp-devs" aria-labelledby="tab-mp-devs">
+            <ul class="services">
+              <li class="service">
+                <h3 class="service__name">Free Public API</h3>
+                <p class="service__text">Access the entire wiki and item database as read only JSON. Call it directly from any frontend or script with zero authentication, or grab a full database dump in a single request.</p>
+                <a class="service__link" href="https://miracleparade.com/developers" target="_blank" rel="noopener">Developer Docs</a>
+              </li>
+              <li class="service">
+                <h3 class="service__name">Open Source and Multilingual</h3>
+                <p class="service__text">Full source code on GitHub and localized across 15 languages.</p>
+                <a class="service__link" href="https://github.com/ptrlrd/miracle-parade" target="_blank" rel="noopener">GitHub</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="project__note">Unofficial fan site. Not affiliated with HoYoverse or miHoYo.</p>
       </div>
     </section>
 
@@ -233,35 +287,30 @@
     <section class="about" id="about">
       <div class="container about__inner">
         <div class="about__copy reveal">
-          <p class="kicker">About the studio</p>
-          <h2 class="section-title">A small studio that ships a few things properly.</h2>
+          <h2 class="section-title">Built from the game files up.</h2>
           <p>
-            Prima Codex started with one problem: there was no single reliable place to
-            understand <em>Slay the Spire 2</em>. Spire Codex fixed that, and the same approach
-            turned out to work for other games too.
-          </p>
-          <p>
-            Every project is built the same way. Get the data right, keep it current, put it
-            where players already are, and leave the API open for whoever wants to build next.
+            Prima Codex started because <em>Slay the Spire 2</em> needed one reliable, fast
+            source of truth. That blueprint now powers every project here: parse data straight
+            from the source, put tools where players already hang out, and leave the API wide open.
           </p>
         </div>
 
         <ul class="principles reveal">
           <li>
-            <h3>Data from the source</h3>
-            <p>Spire Codex is parsed straight from the game files, so new patches land on the site within hours.</p>
+            <h3>Patch Day Speed</h3>
+            <p>Parsed straight from game files so updates go live within hours of a patch.</p>
           </li>
           <li>
-            <h3>Open source</h3>
-            <p>Everything Prima Codex makes is open source, and both projects have a public API anyone can build on.</p>
+            <h3>Always Open</h3>
+            <p>100% open source codebases with free public APIs anyone can build on.</p>
           </li>
           <li>
-            <h3>In your language</h3>
-            <p>Spire Codex ships in every language the game does. Miracle Parade covers fifteen.</p>
+            <h3>Global by Default</h3>
+            <p>Spire Codex supports all 17 of the game's languages. Miracle Parade covers 15.</p>
           </li>
           <li>
-            <h3>Free to use</h3>
-            <p>No paywalls and no accounts needed to look something up.</p>
+            <h3>Zero Friction</h3>
+            <p>Free to use with instant lookups. Sign in only when you want to edit wiki pages or track runs.</p>
           </li>
         </ul>
       </div>
@@ -270,8 +319,8 @@
     <!-- ====================== CONTACT ====================== -->
     <section class="contact" id="contact">
       <div class="container contact__inner reveal">
-        <h2 class="contact__title">Got a game that needs a better companion?</h2>
-        <p class="contact__sub">Questions, partnerships and bug reports are all welcome.</p>
+        <h2 class="contact__title">Building a game, or obsessing over one?</h2>
+        <p class="contact__sub">Reach out for partnerships, API questions, or to pitch the next companion tool.</p>
         <div class="actions">
           <a class="btn" href="mailto:peter@primacodex.com">Email Prima Codex</a>
           <a class="btn btn--ghost" href="https://github.com/ptrlrd" target="_blank" rel="noopener">GitHub</a>
@@ -285,7 +334,7 @@
     <div class="container footer__inner">
       <div class="footer__brand">
         <a class="brand" href="#" aria-label="Prima Codex home">Prima&nbsp;Codex</a>
-        <p class="footer__tag">Companion tools for game communities.</p>
+        <p class="footer__tag">Free, open source tools for game communities.</p>
       </div>
 
       <nav class="footer__col" aria-label="Spire Codex">
